@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Museo Digital · Liviu Badea</title>
+<meta name="description" content="Mi Museo Digital de Liviu Badea: música, vídeo, apps, libro y canales creados con ayuda de inteligencia artificial.">
+<meta property="og:title" content="Mi Museo Digital · Liviu Badea">
+<meta property="og:description" content="Las creaciones de Liviu Badea por salas: música, vídeo, apps, libro y canales.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://digital-ai-museum.netlify.app/">
+<style>
+:root{--bg:#0d1017;--bg2:#141926;--card:#171d2b;--ink:#f2ead8;--muted:#a9b2c3;--gold:#d9a441;--cyan:#57c8d8;--line:#2a3348}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 520px at 50% -120px,#24304d 0,var(--bg) 60%);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:600}
+a{color:var(--cyan)}
+header{position:sticky;top:0;z-index:10;background:rgba(13,16,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:auto;padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.logo{font-family:Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.logo b{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:999px;border:1px solid transparent}
+nav a:hover,nav a:focus-visible{color:var(--ink);border-color:var(--gold);outline:none}
+main,footer{max-width:1080px;margin:auto;padding:28px 20px}
+.hero{text-align:center;padding:44px 10px 26px}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);margin:.15em 0;line-height:1.05}
+.hero p{color:var(--muted);font-size:1.08rem;max-width:640px;margin:10px auto}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.stat{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:12px 20px;min-width:118px}
+.stat b{display:block;font-size:1.5rem;color:var(--gold);font-family:Georgia,serif}
+.stat span{color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.12em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:26px}
+.card{position:relative;display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:24px;min-height:178px;overflow:hidden;background:linear-gradient(150deg,var(--card),var(--bg2))}
+.card::before{content:'';position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--cyan))}
+.card:hover,.card:focus-visible{border-color:var(--gold);outline:none;transform:translateY(-2px)}
+.card .sala{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.card h2{margin:.35em 0 .25em;font-size:1.55rem}
+.card p{color:var(--muted);margin:.25em 0}
+.count{color:var(--cyan);font-weight:600}
+section.sala{display:none}section.sala.activa{display:block}
+.sala-head{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:8px}
+.sala-head h2{font-size:clamp(1.9rem,5vw,2.8rem);margin:.1em 0}
+.sala-head p{color:var(--muted)}
+.volver{display:inline-block;margin-bottom:14px;text-decoration:none}
+.obra{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:14px 0}
+.obra.destacada{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.obra h3{margin:.15em 0;font-size:1.3rem}
+.obra p{color:var(--muted);margin:.35em 0 .6em}
+.meta{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.78rem;color:var(--muted);margin-right:6px}
+audio{width:100%;margin-top:8px}
+.buscador{width:100%;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:1rem;margin:14px 0 4px}
+.buscador:focus{outline:2px solid var(--gold)}
+footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:560px){.bar{justify-content:center}.hero{padding-top:26px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#hall">Mi Museo <b>Digital</b></a>
+<nav aria-label="Salas del museo">
+<a href="#hall">Hall</a><a href="#musica">Música</a><a href="#video">Vídeo</a><a href="#apps">Apps</a><a href="#libro">Libro</a><a href="#canales">Canales</a><a href="#sobre-mi">Sobre mí</a>
+</nav></div></header>
+<main>
+<section id="hall" class="sala">
+<div class="hero">
+<p class="eyebrow">Colección digital · Liviu Badea</p>
+<h1>Un museo de lo que<br>creo con IA</h1>
+<p>Música, vídeo, aplicaciones, un libro y canales educativos. La idea y la dirección son mías; la inteligencia artificial es la herramienta.</p>
+<div class="stats">
+<div class="stat"><b>26</b><span>Canciones</span></div>
+<div class="stat"><b>5</b><span>Salas</span></div>
+<div class="stat"><b>1</b><span>App en vivo</span></div>
+<div class="stat"><b>2</b><span>Canales</span></div>
+</div></div>
+<div class="grid">
+<a class="card" href="#musica"><span class="sala">Sala 01 · Audio</span><h2>Auditorio Musical</h2><p>Composiciones originales creadas con IA.</p><p class="count">26 obras · destacada: Beautiful Paradox</p></a>
+<a class="card" href="#video"><span class="sala">Sala 02 · Vídeo</span><h2>Sala de Vídeo</h2><p>Videoclips de mis canciones.</p><p class="count">1 publicado · 1 en preparación</p></a>
+<a class="card" href="#apps"><span class="sala">Sala 03 · Software</span><h2>Apps</h2><p>Juegos y herramientas web que puedes usar.</p><p class="count">Etimologika, gratis</p></a>
+<a class="card" href="#libro"><span class="sala">Sala 04 · Texto</span><h2>La Biblioteca</h2><p>Mi novela y su audiolibro.</p><p class="count">Próximamente</p></a>
+<a class="card" href="#canales"><span class="sala">Sala 05 · Social</span><h2>Canales</h2><p>Reels y Shorts educativos, cada semana.</p><p class="count">Mente y Dinero · Bily</p></a>
+<a class="card" href="#sobre-mi"><span class="sala">Autor</span><h2>Sobre mí</h2><p>Quién soy y cómo creo.</p><p class="count">Liviu Badea</p></a>
+</div>
+</section>
+
+<section id="musica" class="sala">
+<a class="volver" href="#hall">← Volver al hall</a>
+<div class="sala-head"><p class="eyebrow">Sala 01 · Audio</p><h2>Auditorio Musical</h2>
+<p>26 composiciones originales. Busca por título y escucha: solo suena una a la vez.</p></div>
+<input class="buscador" id="buscar" type="search" placeholder="Buscar una canción…" aria-label="Buscar una canción">
+<div id="lista-musica"></div>
+<p id="sin-resultados" hidden style="color:var(--muted)">Ninguna canción coincide con esa búsqueda.</p>
+</section>
+
+<section id="video" class="sala">
+<a class="volver" href="#hall">← Volver al hall</a>
+<div class="sala-head"><p class="eyebrow">Sala 02 · Vídeo</p><h2>Sala de Vídeo</h2><p>Videoclips construidos escena a escena.</p></div>
+<article class="obra destacada"><p class="meta">Videoclip · Publicado</p><h3>Crossroads &amp; Constellations</h3><p>Videoclip oficial de mi canción: noche azul y ámbar, guitarra y constelaciones.</p><p><a href="https://youtu.be/86XkOzi4ifc" target="_blank" rel="noopener">Ver en YouTube →</a></p></article>
+<article class="obra"><p class="meta">Videoclip · En preparación</p><h3>Beautiful Paradox</h3><p>39 escenas ligadas a la letra, en revisión clip a clip.</p><span class="chip">Próximamente</span></article>
+</section>
+
+<section id="apps" class="sala">
+<a class="volver" href="#hall">← Volver al hall</a>
+<div class="sala-head"><p class="eyebrow">Sala 03 · Software</p><h2>Apps</h2><p>Cosas que funcionan y puedes probar ahora.</p></div>
+<article class="obra destacada"><p class="meta">Juego web · En vivo</p><h3>Etimologika</h3><p>Juego de etimología en español con Ety, el zorro: 3.000 palabras con su historia, reto diario y modo de estudio. Gratis, en el móvil y en el ordenador.</p>
+<p><a href="https://livbad.github.io/etimologika/" target="_blank" rel="noopener">Jugar gratis →</a></p>
+<span class="chip">PWA</span><span class="chip">3.000 palabras</span><span class="chip">@etimologika.app</span></article>
+</section>
+
+<section id="libro" class="sala">
+<a class="volver" href="#hall">← Volver al hall</a>
+<div class="sala-head"><p class="eyebrow">Sala 04 · Texto</p><h2>La Biblioteca</h2><p>Lo que escribo.</p></div>
+<article class="obra"><p class="meta">Novela · Próximamente</p><h3>La paradoja de las 3:47</h3><p>Ciencia ficción y misterio: hay una hora que no debería repetirse. Edición digital y audiolibro en preparación.</p><span class="chip">Ebook</span><span class="chip">Audiolibro</span></article>
+</section>
+
+<section id="canales" class="sala">
+<a class="volver" href="#hall">← Volver al hall</a>
+<div class="sala-head"><p class="eyebrow">Sala 05 · Social</p><h2>Canales</h2><p>Contenido corto, cada semana.</p></div>
+<article class="obra"><p class="meta">Instagram · YouTube</p><h3>Mente y Dinero</h3><p>Psicología del dinero: sesgos, ahorro y decisiones que nos cuestan.</p><p><a href="https://www.instagram.com/menteydinero.es" target="_blank" rel="noopener">@menteydinero.es →</a></p></article>
+<article class="obra"><p class="meta">Instagram · Infantil</p><h3>Fútbol Fácil con Bily</h3><p>Bily, el Profe Gol, enseña fútbol a niños de 6 a 10 años en lecciones cortas.</p><p><a href="https://www.instagram.com/futbolfacilconbily" target="_blank" rel="noopener">@futbolfacilconbily →</a></p></article>
+</section>
+
+<section id="sobre-mi" class="sala">
+<a class="volver" href="#hall">← Volver al hall</a>
+<div class="sala-head"><p class="eyebrow">Autor</p><h2>Sobre mí</h2></div>
+<article class="obra"><h3>Liviu Badea</h3><p>Vivo en Sabadell y creo música, vídeo, aplicaciones y textos con ayuda de diferentes inteligencias artificiales. Cada obra indica cómo está hecha: la idea, la letra y la dirección son mías; la IA es la herramienta, no el autor.</p>
+<p><a href="https://www.instagram.com/liviu.bad" target="_blank" rel="noopener">@liviu.bad →</a></p></article>
+</section>
+</main>
+<footer>Autor · Liviu Badea<br>Mi Museo Digital · 2026</footer>
+<script>
+/* Catálogo de obras: cada pieza es un registro con su sala, tipo y estado.
+   Añadir contenido nuevo = añadir un registro aquí. */
+const BASE='https://digital-ai-museum.netlify.app/';
+const CATALOGO=[
+{id:1,sala:'musica',titulo:'Beautiful Paradox',archivo:'beautiful_paradox.mp3',duracion:'5:10',desc:'La pieza destacada del museo: encontrar libertad en no tener respuestas.',destacada:true},
+{id:2,sala:'musica',titulo:"Cold Number's Game",archivo:'cold_number_s_game.mp3',duracion:'4:46',desc:'Números fríos y una partida que se juega a ritmo constante.'},
+{id:3,sala:'musica',titulo:'Ecos del Abismo',archivo:'ecos_del_abismo.mp3',duracion:'3:54',desc:'Resonancias profundas, como una señal que vuelve desde el fondo.'},
+{id:4,sala:'musica',titulo:'El Juego de Nunca Acabar',archivo:'el_juego_de_nunca_acabar.mp3',duracion:'4:36',desc:'Un bucle que se niega a cerrarse.'},
+{id:5,sala:'musica',titulo:'El Precio de la Duda · versión original',archivo:'el_precio_de_la_duda_version_original.mp3',duracion:'4:06',desc:'La duda y lo que cuesta no decidir.'},
+{id:6,sala:'musica',titulo:'El Precio de la Duda · versión lenta',archivo:'el_precio_de_la_duda_version_lenta.mp3',duracion:'4:19',desc:'La misma duda, respirando más despacio.'},
+{id:7,sala:'musica',titulo:'Hijos del Relámpago',archivo:'hijos_del_relampago.mp3',duracion:'4:47',desc:'Energía eléctrica y cielo abierto.'},
+{id:8,sala:'musica',titulo:'Laberinto de Espejos',archivo:'laberinto_de_espejos.mp3',duracion:'4:09',desc:'Reflejos que se persiguen unos a otros.'},
+{id:9,sala:'musica',titulo:'Labyrinth of Glass',archivo:'labyrinth_of_glass.mp3',duracion:'4:23',desc:'Un laberinto frágil, en inglés.'},
+{id:10,sala:'musica',titulo:'Leyes del Viento',archivo:'leyes_del_viento.mp3',duracion:'4:12',desc:'Lo que el viento ordena y lo que desordena.'},
+{id:11,sala:'musica',titulo:'Cartografía de lo Invisible',archivo:'cartografia_de_lo_invisible.mp3',duracion:'5:49',desc:'Mapas de lo que no se ve pero se siente.'},
+{id:12,sala:'musica',titulo:'Patrones',archivo:'patrones.mp3',duracion:'5:06',desc:'Formas que se repiten hasta volverse música.'},
+{id:13,sala:'musica',titulo:'Seeds of Tomorrow',archivo:'seeds_of_tomorrow.mp3',duracion:'4:04',desc:'Semillas de mañana, en inglés.'},
+{id:14,sala:'musica',titulo:'Un Sueño Cósmico Ancestral',archivo:'un_sueno_cosmico_ancestral.mp3',duracion:'4:29',desc:'Un sueño viejo como las estrellas.'},
+{id:15,sala:'musica',titulo:'Vesnica Oglinda',archivo:'vesnica_oglinda.mp3',duracion:'4:39',desc:'El espejo eterno, en rumano.'},
+{id:16,sala:'musica',titulo:'Vivir el Momento',archivo:'vivir_el_momento.mp3',duracion:'3:04',desc:'Cerrar la visita aquí y ahora.'},
+{id:17,sala:'musica',titulo:'La dualidad humana',archivo:'la_dualidad_humana.mp3',duracion:'6:04',desc:'El cielo y el infierno que forjamos nosotros.'},
+{id:18,sala:'musica',titulo:'Crossroads & Constellations',archivo:'crossroads_constellations.mp3',duracion:'6:28',desc:'Cruces de caminos bajo las constelaciones.'},
+{id:19,sala:'musica',titulo:'Anemoia',archivo:'anemoia.mp3',duracion:'4:40',desc:'Nostalgia por un tiempo que no viviste.'},
+{id:20,sala:'musica',titulo:'Bajo el Sol',archivo:'bajo_el_sol.mp3',duracion:'5:36',desc:'Vanidad de vanidades, todo bajo el sol.'},
+{id:21,sala:'musica',titulo:'Learning to Love',archivo:'learning_to_love.mp3',duracion:'5:05',desc:'Aprender a amar empieza por uno mismo.'},
+{id:22,sala:'musica',titulo:'El Hilo del Mundo',archivo:'el_hilo_del_mundo.mp3',duracion:'4:43',desc:'Todo está cosido: un hilo mueve el mundo.'},
+{id:23,sala:'musica',titulo:'Verano en el Planeta',archivo:'verano_en_el_planeta.mp3',duracion:'3:57',desc:'Playa, montaña y vida en estado puro.'},
+{id:24,sala:'musica',titulo:'The Shoreline',archivo:'the_shoreline.mp3',duracion:'6:52',desc:'Donde la tierra se encuentra con el mar.'},
+{id:25,sala:'musica',titulo:'El Vacío y las Cosas',archivo:'el_vacio_y_las_cosas.mp3',duracion:'5:05',desc:'El vacío no se llena con cosas.'},
+{id:26,sala:'musica',titulo:'The Architect',archivo:'the_architect.mp3',duracion:'6:15',desc:'El arquitecto de mundos posibles.'}
+];
+const lista=document.getElementById('lista-musica');
+CATALOGO.filter(o=>o.sala==='musica').forEach(o=>{
+ const d=document.createElement('article');d.className='obra'+(o.destacada?' destacada':'');d.dataset.titulo=o.titulo.toLowerCase();
+ d.innerHTML='<p class="meta">Obra '+String(o.id).padStart(3,'0')+' · '+o.duracion+' · creada con IA</p><h3></h3><p></p>';
+ d.querySelector('h3').textContent=o.titulo;d.querySelectorAll('p')[1].textContent=o.desc;
+ const a=document.createElement('audio');a.controls=true;a.preload='metadata';a.src=BASE+o.archivo;
+ a.setAttribute('aria-label','Reproducir '+o.titulo);
+ a.addEventListener('play',()=>document.querySelectorAll('audio').forEach(x=>{if(x!==a)x.pause()}));
+ d.appendChild(a);lista.appendChild(d);
+});
+document.getElementById('buscar').addEventListener('input',e=>{
+ const q=e.target.value.trim().toLowerCase();let visibles=0;
+ lista.querySelectorAll('.obra').forEach(d=>{const ok=d.dataset.titulo.includes(q);d.style.display=ok?'':'none';if(ok)visibles++});
+ document.getElementById('sin-resultados').hidden=visibles>0;
+});
+function mostrar(){
+ const id=(location.hash||'#hall').slice(1);
+ const el=document.getElementById(id);
+ const ok=el&&el.classList.contains('sala');
+ document.querySelectorAll('section.sala').forEach(s=>s.classList.toggle('activa',s.id===(ok?id:'hall')));
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',mostrar);mostrar();
+</script>
+</body>
+</html>
