@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mi Museo Digital · Liviu Badea</title>
-<meta name="description" content="Mi Museo Digital de Liviu Badea: música, vídeo, apps, libro y canales creados con ayuda de inteligencia artificial.">
+<meta name="description" content="Mi Museo Digital de Liviu Badea: música, vídeo, podcasts, apps, libro y canales creados con ayuda de inteligencia artificial.">
 <meta property="og:title" content="Mi Museo Digital · Liviu Badea">
-<meta property="og:description" content="Las creaciones de Liviu Badea por salas: música, vídeo, apps, libro y canales.">
+<meta property="og:description" content="Las creaciones de Liviu Badea por salas: música, vídeo, podcasts, apps, libro y canales.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://digital-ai-museum.netlify.app/">
 <style>
@@ -51,6 +51,7 @@ section.sala{display:none}section.sala.activa{display:block}
 .meta{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.78rem;color:var(--muted);margin-right:6px}
 audio{width:100%;margin-top:8px}
+iframe.podcast{width:100%;height:120px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);margin-top:8px}
 .buscador{width:100%;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:1rem;margin:14px 0 4px}
 .buscador:focus{outline:2px solid var(--gold)}
 footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
@@ -61,26 +62,27 @@ footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);fon
 <header><div class="bar">
 <a class="logo" href="#hall">Mi Museo <b>Digital</b></a>
 <nav aria-label="Salas del museo">
-<a href="#hall">Hall</a><a href="#musica">Música</a><a href="#video">Vídeo</a><a href="#apps">Apps</a><a href="#libro">Libro</a><a href="#canales">Canales</a><a href="#sobre-mi">Sobre mí</a>
+<a href="#hall">Hall</a><a href="#musica">Música</a><a href="#video">Vídeo</a><a href="#podcasts">Podcasts</a><a href="#apps">Apps</a><a href="#libro">Libro</a><a href="#canales">Canales</a><a href="#sobre-mi">Sobre mí</a>
 </nav></div></header>
 <main>
 <section id="hall" class="sala">
 <div class="hero">
 <p class="eyebrow">Colección digital · Liviu Badea</p>
 <h1>Un museo de lo que<br>creo con IA</h1>
-<p>Música, vídeo, aplicaciones, un libro y canales educativos. La idea y la dirección son mías; la inteligencia artificial es la herramienta.</p>
+<p>Música, vídeo, podcasts, aplicaciones, un libro y canales educativos. La idea y la dirección son mías; la inteligencia artificial es la herramienta.</p>
 <div class="stats">
 <div class="stat"><b>26</b><span>Canciones</span></div>
-<div class="stat"><b>5</b><span>Salas</span></div>
+<div class="stat"><b>6</b><span>Salas</span></div>
 <div class="stat"><b>1</b><span>App en vivo</span></div>
 <div class="stat"><b>2</b><span>Canales</span></div>
 </div></div>
 <div class="grid">
 <a class="card" href="#musica"><span class="sala">Sala 01 · Audio</span><h2>Auditorio Musical</h2><p>Composiciones originales creadas con IA.</p><p class="count">26 obras · destacada: Beautiful Paradox</p></a>
 <a class="card" href="#video"><span class="sala">Sala 02 · Vídeo</span><h2>Sala de Vídeo</h2><p>Videoclips de mis canciones.</p><p class="count">1 publicado · 1 en preparación</p></a>
-<a class="card" href="#apps"><span class="sala">Sala 03 · Software</span><h2>Apps</h2><p>Juegos y herramientas web que puedes usar.</p><p class="count">Etimologika, gratis</p></a>
-<a class="card" href="#libro"><span class="sala">Sala 04 · Texto</span><h2>La Biblioteca</h2><p>Mi novela y su audiolibro.</p><p class="count">Próximamente</p></a>
-<a class="card" href="#canales"><span class="sala">Sala 05 · Social</span><h2>Canales</h2><p>Reels y Shorts educativos, cada semana.</p><p class="count">Mente y Dinero · Bily</p></a>
+<a class="card" href="#podcasts"><span class="sala">Sala 03 · Conversación</span><h2>Podcasts</h2><p>Conversaciones sobre ideas, libros y autores.</p><p class="count">1 episodio · 16:27</p></a>
+<a class="card" href="#apps"><span class="sala">Sala 04 · Software</span><h2>Apps</h2><p>Juegos y herramientas web que puedes usar.</p><p class="count">Etimologika, gratis</p></a>
+<a class="card" href="#libro"><span class="sala">Sala 05 · Texto</span><h2>La Biblioteca</h2><p>Mi novela y su audiolibro.</p><p class="count">Próximamente</p></a>
+<a class="card" href="#canales"><span class="sala">Sala 06 · Social</span><h2>Canales</h2><p>Reels y Shorts educativos, cada semana.</p><p class="count">Mente y Dinero · Bily</p></a>
 <a class="card" href="#sobre-mi"><span class="sala">Autor</span><h2>Sobre mí</h2><p>Quién soy y cómo creo.</p><p class="count">Liviu Badea</p></a>
 </div>
 </section>
@@ -101,9 +103,17 @@ footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);fon
 <article class="obra"><p class="meta">Videoclip · En preparación</p><h3>Beautiful Paradox</h3><p>39 escenas ligadas a la letra, en revisión clip a clip.</p><span class="chip">Próximamente</span></article>
 </section>
 
+<section id="podcasts" class="sala">
+<a class="volver" href="#hall">← Volver al hall</a>
+<div class="sala-head"><p class="eyebrow">Sala 03 · Conversación</p><h2>Podcasts</h2><p>Conversaciones para escuchar con calma.</p></div>
+<article class="obra destacada"><p class="meta">Podcast · 16:27</p><h3>Alfonso López Quintás · La manipulación del hombre a través del lenguaje</h3><p>Cómo el lenguaje puede orientar, presionar y manipular sin que nos demos cuenta.</p>
+<iframe class="podcast" src="https://drive.google.com/file/d/1V13afz8_UhRp-04NC2PKmnOgxJEpCKyK/preview" title="Reproducir: Alfonso López Quintás, La manipulación del hombre a través del lenguaje" loading="lazy" allow="autoplay"></iframe>
+<p><a href="https://drive.google.com/file/d/1V13afz8_UhRp-04NC2PKmnOgxJEpCKyK/view?usp=sharing" target="_blank" rel="noopener">Abrir en Google Drive →</a></p></article>
+</section>
+
 <section id="apps" class="sala">
 <a class="volver" href="#hall">← Volver al hall</a>
-<div class="sala-head"><p class="eyebrow">Sala 03 · Software</p><h2>Apps</h2><p>Cosas que funcionan y puedes probar ahora.</p></div>
+<div class="sala-head"><p class="eyebrow">Sala 04 · Software</p><h2>Apps</h2><p>Cosas que funcionan y puedes probar ahora.</p></div>
 <article class="obra destacada"><p class="meta">Juego web · En vivo</p><h3>Etimologika</h3><p>Juego de etimología en español con Ety, el zorro: 3.000 palabras con su historia, reto diario y modo de estudio. Gratis, en el móvil y en el ordenador.</p>
 <p><a href="https://livbad.github.io/etimologika/" target="_blank" rel="noopener">Jugar gratis →</a></p>
 <span class="chip">PWA</span><span class="chip">3.000 palabras</span><span class="chip">@etimologika.app</span></article>
@@ -111,13 +121,13 @@ footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);fon
 
 <section id="libro" class="sala">
 <a class="volver" href="#hall">← Volver al hall</a>
-<div class="sala-head"><p class="eyebrow">Sala 04 · Texto</p><h2>La Biblioteca</h2><p>Lo que escribo.</p></div>
+<div class="sala-head"><p class="eyebrow">Sala 05 · Texto</p><h2>La Biblioteca</h2><p>Lo que escribo.</p></div>
 <article class="obra"><p class="meta">Novela · Próximamente</p><h3>La paradoja de las 3:47</h3><p>Ciencia ficción y misterio: hay una hora que no debería repetirse. Edición digital y audiolibro en preparación.</p><span class="chip">Ebook</span><span class="chip">Audiolibro</span></article>
 </section>
 
 <section id="canales" class="sala">
 <a class="volver" href="#hall">← Volver al hall</a>
-<div class="sala-head"><p class="eyebrow">Sala 05 · Social</p><h2>Canales</h2><p>Contenido corto, cada semana.</p></div>
+<div class="sala-head"><p class="eyebrow">Sala 06 · Social</p><h2>Canales</h2><p>Contenido corto, cada semana.</p></div>
 <article class="obra"><p class="meta">Instagram · YouTube</p><h3>Mente y Dinero</h3><p>Psicología del dinero: sesgos, ahorro y decisiones que nos cuestan.</p><p><a href="https://www.instagram.com/menteydinero.es" target="_blank" rel="noopener">@menteydinero.es →</a></p></article>
 <article class="obra"><p class="meta">Instagram · Infantil</p><h3>Fútbol Fácil con Bily</h3><p>Bily, el Profe Gol, enseña fútbol a niños de 6 a 10 años en lecciones cortas.</p><p><a href="https://www.instagram.com/futbolfacilconbily" target="_blank" rel="noopener">@futbolfacilconbily →</a></p></article>
 </section>
